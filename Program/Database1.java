@@ -174,10 +174,11 @@ public class Database1 {
 
             boolean found = false;
 
+            // for each pokemon in pokedex[]:
             for (Pokemon p :pokedex) {
-                if (p != null) {
-                    if (p.getName().equalsIgnoreCase(search) || p.dexNumber().equals(search)) {
-                        p.displayInfo();
+                if (p != null) {      // if pokemon is NOT nothing
+                    if (p.getName().equalsIgnoreCase(search) || p.dexNumber().equals(search)) {   // if pokemon == search query (case insensitive) OR pokemon == number search query:
+                        p.displayInfo();   // display pokemon info
                         found = true;
                         break;
                     }
